@@ -16,7 +16,7 @@
 ## 💼 Internship Details
 
 - **Author:** Jaya Sri Vardhan Samgoju
-- **Intern ID:** CITS3800
+- **Intern ID:** CT-2184
 - **Email:** [srivardhansamgoju@gmail.com](mailto:srivardhansamgoju@gmail.com)
 
 ---
